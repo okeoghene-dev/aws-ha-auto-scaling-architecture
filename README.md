@@ -10,7 +10,9 @@ This project demonstrates that high availability is not just about having backup
 
 ## Architecture Diagram
 
-![Architecture Diagram](architecture-diagram.png)
+![Architecture Diagram](architecture-diagram.svg)
+
+[Open the editable draw.io architecture source](architecture-diagram.drawio)
 
 ---
 
